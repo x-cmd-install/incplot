@@ -1,4 +1,4 @@
-- repo: vaur
+- repo: aur
   srcname: incplot
   binname: incplot
   visiblename: incplot
@@ -10,7 +10,7 @@
     - incom-0@aur
   licenses:
     - MIT
-- repo: aur
+- repo: vaur
   srcname: incplot
   binname: incplot
   visiblename: incplot
