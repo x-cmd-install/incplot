@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/InCom-0/incplot/releases/341866837",
-  "assets_url": "https://api.github.com/repos/InCom-0/incplot/releases/341866837/assets",
-  "upload_url": "https://uploads.github.com/repos/InCom-0/incplot/releases/341866837/assets{?name,label}",
-  "html_url": "https://github.com/InCom-0/incplot/releases/tag/v1.0.3",
-  "id": 341866837,
+  "url": "https://api.github.com/repos/InCom-0/incplot/releases/501590909",
+  "assets_url": "https://api.github.com/repos/InCom-0/incplot/releases/501590909/assets",
+  "upload_url": "https://uploads.github.com/repos/InCom-0/incplot/releases/501590909/assets{?name,label}",
+  "html_url": "https://github.com/InCom-0/incplot/releases/tag/v1.0.4",
+  "id": 501590909,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOj5hr84UYHlV",
-  "tag_name": "v1.0.3",
-  "target_commitish": "660c89d8ec114239f1e658a801ea15d2e0291a84",
+  "node_id": "RE_kwDOOj5hr84d5at9",
+  "tag_name": "v1.0.4",
+  "target_commitish": "26859601a0b75ddf5b31a220624e8dca5b59bfe6",
   "name": null,
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-06-19T09:31:34Z",
-  "updated_at": "2026-06-19T09:53:27Z",
-  "published_at": "2026-06-19T09:53:27Z",
+  "created_at": "2026-12-28T21:43:29Z",
+  "updated_at": "2026-12-28T23:02:54Z",
+  "published_at": "2026-12-28T23:02:54Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/452055983",
-      "id": 452055983,
-      "node_id": "RA_kwDOOj5hr84a8dOv",
+      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/961393826",
+      "id": 961393826,
+      "node_id": "RA_kwDOOj5hr845TbSi",
       "name": "incplot_windows_msvc_arm64.zip",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 3480444,
-      "digest": "sha256:5d76e884cdf7cc5285895e6ac94c396ba663999840a36758eff00b7080a92fab",
-      "download_count": 10,
-      "created_at": "2026-06-19T09:53:26Z",
-      "updated_at": "2026-06-19T09:53:26Z",
-      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_arm64.zip"
+      "size": 3420493,
+      "digest": "sha256:a671905405645e7b5dcde82b4d93b34a778057a935722369fc86e9b82f148db5",
+      "download_count": 1,
+      "created_at": "2026-12-28T23:02:52Z",
+      "updated_at": "2026-12-28T23:02:52Z",
+      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_arm64.zip"
     },
     {
-      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/452055980",
-      "id": 452055980,
-      "node_id": "RA_kwDOOj5hr84a8dOs",
+      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/961393827",
+      "id": 961393827,
+      "node_id": "RA_kwDOOj5hr845TbSj",
       "name": "incplot_windows_msvc_x86_64.zip",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 3853590,
-      "digest": "sha256:a2480d2865292a0210ef09faedb4c1eb06ac2634ee7aeeb8f74d971208f3785e",
-      "download_count": 41,
-      "created_at": "2026-06-19T09:53:26Z",
-      "updated_at": "2026-06-19T09:53:26Z",
-      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_x86_64.zip"
+      "size": 3655454,
+      "digest": "sha256:28291c215032c096aeb1e1f16f76cb9998167e5bbc53556e4bfd0334d0f2318f",
+      "download_count": 2,
+      "created_at": "2026-12-28T23:02:52Z",
+      "updated_at": "2026-12-28T23:02:53Z",
+      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_x86_64.zip"
     },
     {
-      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/452055981",
-      "id": 452055981,
-      "node_id": "RA_kwDOOj5hr84a8dOt",
+      "url": "https://api.github.com/repos/InCom-0/incplot/releases/assets/961393825",
+      "id": 961393825,
+      "node_id": "RA_kwDOOj5hr845TbSh",
       "name": "shasum.txt",
       "label": "",
       "uploader": {
@@ -138,14 +138,14 @@
       "content_type": "text/plain; charset=utf-8",
       "state": "uploaded",
       "size": 195,
-      "digest": "sha256:89c813d6b7c2866bb183fe9eb334bee09ea80f202ceeef9775e42fba61c4e527",
-      "download_count": 9,
-      "created_at": "2026-06-19T09:53:26Z",
-      "updated_at": "2026-06-19T09:53:26Z",
-      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.3/shasum.txt"
+      "digest": "sha256:fe663c749abaeba134f3253df0ab7ae64899b472449c51d21a78082768468ea0",
+      "download_count": 3,
+      "created_at": "2026-12-28T23:02:52Z",
+      "updated_at": "2026-12-28T23:02:52Z",
+      "browser_download_url": "https://github.com/InCom-0/incplot/releases/download/v1.0.4/shasum.txt"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/InCom-0/incplot/tarball/v1.0.3",
-  "zipball_url": "https://api.github.com/repos/InCom-0/incplot/zipball/v1.0.3",
-  "body": "```\n\n```\n\n## Install\n\n1. Download the appropriate binary archive for your platform\n2. Extract\n3. Run `incplot` in your terminal emulator of choice\n\n### Manual\n\n### Package Managers\n\n\n## SHA256 Checksums\n```\n5d76e884cdf7cc5285895e6ac94c396ba663999840a36758eff00b7080a92fab  incplot_windows_msvc_arm64.zip\na2480d2865292a0210ef09faedb4c1eb06ac2634ee7aeeb8f74d971208f3785e  incplot_windows_msvc_x86_64.zip\n```\n"
+  "tarball_url": "https://api.github.com/repos/InCom-0/incplot/tarball/v1.0.4",
+  "zipball_url": "https://api.github.com/repos/InCom-0/incplot/zipball/v1.0.4",
+  "body": "```\n\n```\n\n## Install\n\n1. Download the appropriate binary archive for your platform\n2. Extract\n3. Run `incplot` in your terminal emulator of choice\n\n### Manual\n\n### Package Managers\n\n\n## SHA256 Checksums\n```\na671905405645e7b5dcde82b4d93b34a778057a935722369fc86e9b82f148db5  incplot_windows_msvc_arm64.zip\n28291c215032c096aeb1e1f16f76cb9998167e5bbc53556e4bfd0334d0f2318f  incplot_windows_msvc_x86_64.zip\n```\n"
 }
