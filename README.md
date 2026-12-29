@@ -32,8 +32,8 @@ Total: **4,451** lines of code across **24** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.0.3` (2026-06-19)
-- **Last commit**: 2026-12-19
+- **Latest**: `v1.0.4` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 3
 
 ## Popularity
@@ -42,26 +42,26 @@ Total: **4,451** lines of code across **24** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 241
+- **Releases**: 21 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 242
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 3 |
-| 360d | 2026-01-02 | 4 | 0 | 0 | 3 | 0 | 102 |
-| last720d | 2025-01-07 | 20 | 0 | 0 | 8 | 0 | 241 |
+| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 0 | 0 | 4 |
+| 360d | 2026-01-03 | 5 | 0 | 0 | 3 | 0 | 103 |
+| last720d | 2025-01-08 | 21 | 0 | 0 | 8 | 0 | 242 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [incplot_windows_msvc_arm64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_arm64.zip) | 3.3 MiB | `native/win/arm64` |
-| [incplot_windows_msvc_x86_64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_x86_64.zip) | 3.7 MiB | `native/win/x64` |
-| [shasum.txt](https://github.com/InCom-0/incplot/releases/download/v1.0.3/shasum.txt) | 195 B | `other` |
+| [incplot_windows_msvc_arm64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_arm64.zip) | 3.3 MiB | `native/win/arm64` |
+| [incplot_windows_msvc_x86_64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_x86_64.zip) | 3.5 MiB | `native/win/x64` |
+| [shasum.txt](https://github.com/InCom-0/incplot/releases/download/v1.0.4/shasum.txt) | 195 B | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for incplot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:07:42Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:51:29Z._

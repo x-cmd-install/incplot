@@ -32,8 +32,8 @@ x install incplot
 
 ## 发布
 
-- **最新版本**: `v1.0.3` (2026-06-19)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v1.0.4` (2026-12-28)
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 3 个
 
 ## 流行度
@@ -42,26 +42,26 @@ x install incplot
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 8 · **开放 issue**: 0 · **提交数**: 241
+- **发布数**: 21 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 8 · **开放 issue**: 0 · **提交数**: 242
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 3 |
-| 360d | 2026-01-02 | 4 | 0 | 0 | 3 | 0 | 102 |
-| last720d | 2025-01-07 | 20 | 0 | 0 | 8 | 0 | 241 |
+| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-30 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-07-02 | 1 | 0 | 0 | 0 | 0 | 4 |
+| 360d | 2026-01-03 | 5 | 0 | 0 | 3 | 0 | 103 |
+| last720d | 2025-01-08 | 21 | 0 | 0 | 8 | 0 | 242 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [incplot_windows_msvc_arm64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_arm64.zip) | 3.3 MiB | `native/win/arm64` |
-| [incplot_windows_msvc_x86_64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.3/incplot_windows_msvc_x86_64.zip) | 3.7 MiB | `native/win/x64` |
-| [shasum.txt](https://github.com/InCom-0/incplot/releases/download/v1.0.3/shasum.txt) | 195 B | `other` |
+| [incplot_windows_msvc_arm64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_arm64.zip) | 3.3 MiB | `native/win/arm64` |
+| [incplot_windows_msvc_x86_64.zip](https://github.com/InCom-0/incplot/releases/download/v1.0.4/incplot_windows_msvc_x86_64.zip) | 3.5 MiB | `native/win/x64` |
+| [shasum.txt](https://github.com/InCom-0/incplot/releases/download/v1.0.4/shasum.txt) | 195 B | `other` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ incplot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:07:43Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:51:29Z._
